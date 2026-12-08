@@ -32,6 +32,8 @@ public class bird : MonoBehaviour
     }
     void OnCollisionEnter2D ()
     {
+        isDead = true;
         anim.SetTrigger("Die");
+        GameControl.instance.BirdDied ();
     }
 }

@@ -14,7 +14,7 @@ public class CollumPool : MonoBehaviour
     private GameObject[] collums;
     private Vector2 objectPoolPosition = new Vector2(-15f, 25f);
     private float timeSinceLastSpawned;
-    private float spawnXPosition = 10f;
+    private float spawnXPosition = 5f;
     private int currentCollum = 0;
 
     // Start is called before the first frame update
